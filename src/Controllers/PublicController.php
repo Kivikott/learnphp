@@ -23,6 +23,32 @@ class PublicController
         view('us', compact('title', 'articles'));
     }
 
+    public function tech()
+    {
+        $title = 'Technology';
+        $posts = [
+            [
+                'title' => 'Some Tech title 1',
+                'content' => 'Some Tech content 1',
+                'date' => 'March 3, 2024',
+                'author' => 'Mirell'
+            ],
+            [
+                'title' => 'Some Tech title 2',
+                'content' => 'Some Tech content 2',
+                'date' => 'June 14, 2024',
+                'author' => 'Mirell'
+            ],
+            [
+                'title' => 'Some Tech title 3',
+                'content' => 'Some Tech content 3',
+                'date' => 'October 9, 2024',
+                'author' => 'Mirell'
+            ],
+        ];
+        view('tech', compact('title', 'posts'));
+    }
+
     public function forms()
     {
         view('forms');
